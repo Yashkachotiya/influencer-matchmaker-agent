@@ -1,0 +1,13 @@
+def generate_outreach(influencer, brand):
+    return f"""
+Hi {influencer['name']},
+
+We at {brand} love your content in the {influencer['niche']} space.
+Your engagement and audience authenticity really stand out.
+
+We’d love to collaborate on an upcoming campaign.
+Let us know if you're interested!
+
+Best,
+{brand} Team
+"""

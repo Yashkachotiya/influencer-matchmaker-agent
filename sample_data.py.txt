@@ -1,0 +1,26 @@
+influencers = [
+    {
+        "name": "Aisha Fitness",
+        "niche": "fitness",
+        "followers": 42000,
+        "engagement_rate": 4.8,
+        "audience_quality": 0.92,
+        "fake_score": 0.08
+    },
+    {
+        "name": "TechWithRaj",
+        "niche": "technology",
+        "followers": 120000,
+        "engagement_rate": 2.1,
+        "audience_quality": 0.65,
+        "fake_score": 0.32
+    },
+    {
+        "name": "MinimalLiving",
+        "niche": "lifestyle",
+        "followers": 18000,
+        "engagement_rate": 6.4,
+        "audience_quality": 0.95,
+        "fake_score": 0.05
+    }
+]

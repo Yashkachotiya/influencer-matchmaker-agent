@@ -1,0 +1,27 @@
+from planner import plan_campaign
+from matcher import match_influencers
+from outreach_generator import generate_outreach
+from sample_data import influencers
+
+def run_agent():
+    brand = input("Brand name: ")
+    niche = input("Campaign niche: ")
+
+    print("\n🧠 Planning campaign...")
+    steps = plan_campaign(niche)
+
+    for step in steps:
+        print("•", step)
+
+    print("\n🔍 Matching influencers...\n")
+    results = match_influencers(influencers, niche)
+
+    for inf in results:
+        print(f"✅ {inf['name']} | Score: {inf['final_score']}")
+        print(generate_outreach(inf, brand))
+        print("-" * 50)
+
+    print("\n🎯 Campaign influencers shortlisted successfully!")
+
+if __name__ == "__main__":
+    run_agent()

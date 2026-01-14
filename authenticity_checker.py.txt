@@ -1,0 +1,4 @@
+ def check_authenticity(influencer):
+    if influencer["fake_score"] > 0.3:
+        return False
+    return True

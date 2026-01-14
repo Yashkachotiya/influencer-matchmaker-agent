@@ -1,0 +1,4 @@
+def analyze_influencer(influencer, target_niche):
+    niche_match = 1 if influencer["niche"] == target_niche else 0.5
+    engagement_score = influencer["engagement_rate"] / 10
+    return niche_match * engagement_score

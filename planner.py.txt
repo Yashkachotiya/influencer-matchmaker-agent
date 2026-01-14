@@ -1,0 +1,8 @@
+	def plan_campaign(goal):
+    return [
+        "Analyze brand campaign goal",
+        "Evaluate influencer niche relevance",
+        "Check engagement and authenticity",
+        "Score and shortlist influencers",
+        "Generate outreach messages"
+    ]

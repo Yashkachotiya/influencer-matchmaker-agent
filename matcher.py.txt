@@ -1,0 +1,18 @@
+from influencer_analyzer import analyze_influencer
+from authenticity_checker import check_authenticity
+
+def match_influencers(influencers, niche):
+    shortlisted = []
+
+    for inf in influencers:
+        if not check_authenticity(inf):
+            continue
+
+        score = analyze_influencer(inf, niche)
+        final_score = score * inf["audience_quality"]
+
+        if final_score > 0.25:
+            inf["final_score"] = round(final_score, 2)
+            shortlisted.append(inf)
+
+    return sorted(shortlisted, key=lambda x: x["final_score"], reverse=True)
